@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TrueSeal - Doors & Windows</title>
+    <style>
+        :root {
+            --primary-blue: #0056b3;
+            --dark-bg: #0d1117;
+            --light-bg: #f8f9fa;
+            --text-dark: #1f2937;
+            --text-light: #ffffff;
+            --accent-blue: #00c3ff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--light-bg);
+            color: var(--text-dark);
+        }
+
+        header {
+            background-color: var(--text-light);
+            padding: 15px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo-area h1 {
+            font-size: 28px;
+            font-weight: 700;
+            color: var(--dark-bg);
+        }
+        .logo-area h1 span {
+            color: var(--primary-blue);
+        }
+        .logo-area p {
+            font-size: 12px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: #666;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text-dark);
+            margin-left: 20px;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: var(--primary-blue);
+        }
+
+        .hero {
+            background: linear-gradient(135deg, var(--dark-bg) 60%, var(--primary-blue) 100%);
+            color: var(--text-light);
+            padding: 80px 10%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            min-height: 500px;
+        }
+
+        .hero-text {
+            max-width: 50%;
+        }
+
+        .hero-text h2 {
+            font-size: 45px;
+            line-height: 1.2;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+        .hero-text h2 span {
+            color: var(--accent-blue);
+        }
+
+        .hero-text p {
+            font-size: 18px;
+            margin-bottom: 30px;
+            color: #ccc;
+        }
+
+        .cta-buttons a {
+            display: inline-block;
+            padding: 12px 25px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-right: 15px;
+        }
+        .btn-call { background-color: var(--primary-blue); color: white; }
+        .btn-whatsapp { background-color: #25D366; color: white; }
+
+        .hero-image {
+            width: 45%;
+            height: 380px;
+            border-radius: 10px;
+            border-left: 5px solid var(--accent-blue);
+            overflow: hidden;
+            background-color: #1a1a1a;
+        }
+
+        .hero-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .badges-container {
+            background: white;
+            padding: 30px 10%;
+            display: flex;
+            justify-content: space-around;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+        .badge-item h4 {
+            color: var(--primary-blue);
+            font-size: 14px;
+            text-transform: uppercase;
+            margin-top: 5px;
+        }
+
+        .services {
+            padding: 60px 10%;
+            text-align: center;
+        }
+        .services h3 {
+            font-size: 32px;
+            margin-bottom: 40px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        footer {
+            background-color: var(--dark-bg);
+            color: var(--text-light);
+            padding: 50px 10%;
+        }
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+        .footer-col h5 {
+            color: var(--accent-blue);
+            font-size: 18px;
+            margin-bottom: 15px;
+        }
+        .footer-col p {
+            margin-bottom: 10px;
+            color: #aaa;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo-area">
+            <h1>True<span>Seal</span></h1>
+            <p>Doors & Windows</p>
+        </div>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Premium Windows</a>
+            <a href="#">Designer Doors</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h2>Secure <br><span>Your World</span></h2>
+            <p>Advanced Security for Every Passion. Designer entrances that make a statement and are built to last.</p>
+            <div class="cta-buttons">
+                <a href="tel:+447440766770" class="btn-call">📞 CALL NOW</a>
+                <a href="https://wa.me/447440766770" class="btn-whatsapp">💬 WHATSAPP</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="door.jpeg" onerror="this.src='door.jpeg.jpg'; this.onerror=this.src='door.jpeg.jpeg';" alt="TrueSeal Premium Door">
+        </div>
+    </section>
+
+    <section class="badges-container">
+        <div class="badge-item">📦 <h4>Premium Quality</h4></div>
+        <div class="badge-item">🛡️ <h4>Advanced Security</h4></div>
+        <div class="badge-item">✨ <h4>Designer Doors</h4></div>
+        <div class="badge-item">✅ <h4>Guaranteed Performance</h4></div>
+    </section>
+
+    <section class="services">
+        <h3>Quality You Can See. Security You Can Trust.</h3>
+        <div class="grid">
+            <div class="card">
+                <h4>Stop Throwing Money Out the Window</h4>
+                <p>Energy-efficient premium window solutions engineered to lock heat inside.</p>
+            </div>
+            <div class="card">
+                <h4>Built to Last</h4>
+                <p>Form meets function with highly durable materials designed to impress guests.</p>
+            </div>
+            <div class="card">
+                <h4>Love Coming Home</h4>
+                <p>Transforming East London homes with beautiful, bespoke designer entrance solutions.</p>
+            </div>
+        </div>
+    </section>
+  </section> <section class="doors-gallery">
+  <img src="doors.jpg" alt="Bespoke designer entrance doors" style="max-width: 100%; height: auto;">
+</section>
+
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col">
+                <h5>TrueSeal Ltd.</h5>
+                <p>Transforming East London homes<br>with designer entrance solutions.</p>
+                <p><strong>Location:</strong> E15, London, United Kingdom</p>
+            </div>
+            <div class="footer-col">
+                <h5>Get In Touch</h5>
+                <p>📞 Phone: +447440766770</p>
+                <p>💬 WhatsApp: +447440766770</p>
+                <p>📧 Email: info@trueseal.co.uk</p>
+                <p>🌐 Web: www.trueseal.co.uk</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
